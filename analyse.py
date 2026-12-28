@@ -1,26 +1,28 @@
-# Analyse de donnees - Production Animale
-# Auteure : Kouloud Tebib - TP OpenScience
 
 import pandas as pd
+import numpy as np
 import matplotlib.pyplot as plt
+import seaborn as sns
 
-# Donnees d'exemple : production laitiere
-data = {
-    "Vache": ["V1", "V2", "V3", "V4", "V5"],
-    "Production_Lait_L": [22.5, 18.0, 25.3, 19.8, 21.2],
-    "Poids_kg": [550, 520, 600, 540, 580]
-}
+df = pd.read_csv("animaux.csv")
+print(df.head())
+print(df.shape)
+print(df.info())
+print(df.describe())
 
-df = pd.DataFrame(data)
-print(df)
-print("Moyenne production :", df["Production_Lait_L"].mean())
-print("Production totale :", df["Production_Lait_L"].sum())
+print("Nombre d'animaux :", len(df))
+print("Poids moyen :", df["Poids_kg"].mean())
+print("Gain moyen :", df["Gain_poids_kg"].mean())
+print("Consommation moyenne :", df["Consommation_kg_j"].mean())
 
-# Graphique
-plt.bar(df["Vache"], df["Production_Lait_L"])
-plt.title("Production laitiere par vache")
-plt.xlabel("Vache")
-plt.ylabel("Lait (L)")
-plt.savefig("figures_production.png")
+sns.histplot(data=df, x="Poids_kg", kde=True)
+plt.title("Distribution du poids des animaux")
 plt.show()
-print("Graphique sauvegarde !")
+
+sns.scatterplot(data=df, x="Consommation_kg_j", y="Gain_poids_kg", hue="Performance")
+plt.title("Consommation et gain de poids")
+plt.show()
+
+sns.boxplot(data=df, x="Performance", y="Gain_poids_kg")
+plt.title("Gain de poids selon la performance")
+plt.show()
