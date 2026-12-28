@@ -26,3 +26,11 @@ Kouloud Tebib - Universite de Batna
 
 ## Licence
 Projet pedagogique - Open Science - Libre de reutilisation avec citation.
+## Membres du groupe
+
+- Kouloud Tebib
+- Mallek Bennecib
+- Nesrine Boutelhig
+- Sabrina Qaroui
+
+TP OpenScience - Production Animale
