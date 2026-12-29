@@ -5,7 +5,7 @@ Travaux Pratiques sur l'Open Science applique a la Production Animale.
 Objectif : rendre le travail scientifique reproductible, transparent et partage.
 
 ## Auteure
-Kouloud Tebib - Universite de Batna
+Kouloud Tebib - Universite de Souk Ahras
 
 ## Structure du projet
 - Data/ : donnees brutes
